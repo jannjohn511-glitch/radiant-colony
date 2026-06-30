@@ -4,3 +4,4 @@
 - 2026-06-28: add whitelist merkle verification
 - 2026-06-30: add CI workflow
 - 2026-06-30: add pinata upload helper
+- 2026-06-30: update contract compiler
