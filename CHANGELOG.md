@@ -8,3 +8,4 @@
 - 2026-07-03: add metadata generation script
 - 2026-07-03: optimize tokenURI loop
 - 2026-07-05: add security notes
+- 2026-07-05: bump dependency versions
