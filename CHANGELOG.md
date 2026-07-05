@@ -7,3 +7,4 @@
 - 2026-06-30: update contract compiler
 - 2026-07-03: add metadata generation script
 - 2026-07-03: optimize tokenURI loop
+- 2026-07-05: add security notes
