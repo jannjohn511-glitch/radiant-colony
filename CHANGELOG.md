@@ -10,3 +10,4 @@
 - 2026-07-05: add security notes
 - 2026-07-05: bump dependency versions
 - 2026-07-07: add security notes
+- 2026-07-07: style landing page
